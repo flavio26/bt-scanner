@@ -1,0 +1,6 @@
+build/
+dist/
+*.jks
+*.keystore
+userscript/
+tests/userscript_core.test.js
